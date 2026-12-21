@@ -22,11 +22,13 @@ permalink: /teaching/
 
 <a href="https://github.com/mikel-egana-aranguren/DBA">https://github.com/mikel-egana-aranguren/DBA (EUS)</a>: 
 <a href="https://github.com/mikel-egana-aranguren/DBA/tree/release_23_24_3">2023-2024</a>, 
-<a href="https://github.com/mikel-egana-aranguren/EHU-DBA-31/tree/release_24_25_2">2024-2025</a>.
+<a href="https://github.com/mikel-egana-aranguren/EHU-DBA-31/tree/release_24_25_2">2024-2025</a>,
+<a href="https://github.com/mikel-egana-aranguren/EHU-DBA-31/tree/release_25_26_5">2025-2026</a>.
 
 <a href="https://github.com/mikel-egana-aranguren/ABD">https://github.com/mikel-egana-aranguren/ABD (CAST)</a>:  
 <a href="https://github.com/mikel-egana-aranguren/ABD/tree/release_23_24_4">2023-2024</a>, 
-<a href="https://github.com/mikel-egana-aranguren/EHU-ABD-01/tree/release_24_25_2">2024-2025</a>.
+<a href="https://github.com/mikel-egana-aranguren/EHU-ABD-01/tree/release_24_25_2">2024-2025</a>,
+<a href="https://github.com/mikel-egana-aranguren/EHU-ABD-01/tree/release_25_26_5">2025-2026</a>.
 
 <h3>Sistemas de Gestión de Seguridad de Sistemas de Información (SGSSI)</h3>
 
