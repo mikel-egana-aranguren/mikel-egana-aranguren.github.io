@@ -39,6 +39,7 @@ permalink: /teaching/
 <a href="https://github.com/mikel-egana-aranguren/EHU-ISSKS-31/tree/release_24_25_4">2024-2025</a>, 
 <a href="https://github.com/mikel-egana-aranguren/EHU-ISSKS-31/tree/release_25_26_2">2025-2026</a>, 
 <a href="https://github.com/mikel-egana-aranguren/EHU-ISSKS-31/tree/release_26_27_11">2026-2027</a>.
+
 <a href="https://github.com/mikel-egana-aranguren/EHU-SGSSI-01">https://github.com/mikel-egana-aranguren/EHU-SGSSI-01 (CAST)</a>: 2020-2021, 
 <a href="https://github.com/mikel-egana-aranguren/EHU-SGSSI-01/tree/2021-2022">2021-2022</a>, 
 <a href="https://github.com/mikel-egana-aranguren/EHU-SGSSI-01/tree/2022-2023">2022-2023</a>, 
